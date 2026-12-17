@@ -1,6 +1,6 @@
 # Amanda (Yu) Silveira 
 
-**`Desenvolvedora Back-end`**
+**`Desenvolvedora Full-stack`**
 
 ---
 
